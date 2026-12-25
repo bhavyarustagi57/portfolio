@@ -8,14 +8,14 @@ export const navigation = [
 ]
 
 export const skillGroups = [
-  { label: 'Languages', values: ['Python', 'TypeScript', 'SQL'] },
-  { label: 'AI / LLM', values: ['RAG', 'LLM Agents', 'Embeddings', 'Semantic Search', 'MCP', 'Tool Calling', 'Prompt Engineering'] },
+  { label: 'Languages', values: ['Python', 'TypeScript', 'JavaScript', 'SQL'] },
+  { label: 'AI / LLM', values: ['RAG', 'LLM Agents', 'Embeddings', 'Semantic Search', 'MCP', 'Tool Calling', 'LangGraph'] },
   { label: 'Agent Engineering', values: ['Agent Orchestration', 'Human-in-the-Loop', 'Guardrails', 'Structured Outputs'] },
-  { label: 'Frameworks', values: ['FastAPI', 'React', 'Next.js', 'Node.js'] },
+  { label: 'Frameworks', values: ['FastAPI', 'React', 'Next.js', 'Node.js', 'Express'] },
   { label: 'Databases', values: ['PostgreSQL', 'MongoDB Atlas', 'Redis', 'MongoDB Atlas Vector Search'] },
-  { label: 'Evaluation / Observability', values: ['LLM-as-a-Judge', 'Rubric Evaluation', 'Statistical Calibration', 'Regression Detection'] },
+  { label: 'Observability', values: ['LLM-as-a-Judge', 'Rubric Evaluation', 'Statistical Calibration', 'Regression Detection'] },
   { label: 'Backend Engineering', values: ['REST APIs', 'Async Processing', 'Background Jobs', 'SSE', 'Idempotency', 'Retry / Backoff'] },
-  { label: 'Tools', values: ['Docker', 'Git', 'GitHub', 'GitHub App/API', 'Dramatiq', 'Pytest', 'OpenAI API'] },
+  { label: 'Tools', values: ['Docker', 'Git', 'GitHub', 'GitHub App/API', 'Dramatiq', 'Pytest', 'OpenAI API', 'SQLAlchemy'] },
 ]
 
 export const links = {
