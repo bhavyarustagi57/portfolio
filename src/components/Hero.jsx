@@ -20,7 +20,7 @@ export default function Hero({ dark, onToggleTheme }) {
       </div>
       <div className="hero-actions">
         <a href="#projects" className="button primary">View projects <FolderOpen size={15} /></a>
-        <a href={links.resume} className="button secondary" download="Bhavya-Rustagi-Resume.pdf">Resume <FileDown size={15} /></a>
+        <a href={links.resume} className="button secondary" target="_blank" rel="noopener noreferrer">Resume <FileDown size={15} /></a>
         <a href={links.github} className="button icon-action" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile"><Github size={17} /></a>
         <a href={links.linkedin} className="button icon-action" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile"><Linkedin size={17} /></a>
       </div>
